@@ -15,23 +15,23 @@ class Zoxy < Formula
   # cannot run, which is the failure worth having.
   on_macos do
     on_arm do
-      url "https://github.com/zoxy-io/zoxy/releases/download/v2.0.0/zoxy-2.0.0-aarch64-macos.tar.gz"
-      sha256 "55ff2b55e3d457654f69319ef59ce92684909a8a0a0b8f8e46ac26cf1e760d5f"
+      url "https://github.com/zoxy-io/zoxy/releases/download/v2.1.0/zoxy-2.1.0-aarch64-macos.tar.gz"
+      sha256 "267a33e14c96691bd959cdf5561069915c9ea8f194bd1178065e09f147816090"
     end
     on_intel do
-      url "https://github.com/zoxy-io/zoxy/releases/download/v2.0.0/zoxy-2.0.0-x86_64-macos.tar.gz"
-      sha256 "e34be7c5c0a531cff297f41976a4e3de094c05eef4277548807517de78e137bc"
+      url "https://github.com/zoxy-io/zoxy/releases/download/v2.1.0/zoxy-2.1.0-x86_64-macos.tar.gz"
+      sha256 "c323f953bb359af407017c9a18f37c5c356edcc036e0750872fa176cd6b23ec5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zoxy-io/zoxy/releases/download/v2.0.0/zoxy-2.0.0-aarch64-linux.tar.gz"
-      sha256 "e9f789f5c0787a40b8766594a799ae7d7fb6313dec1d363debb2dcf316517359"
+      url "https://github.com/zoxy-io/zoxy/releases/download/v2.1.0/zoxy-2.1.0-aarch64-linux.tar.gz"
+      sha256 "a415b0e8fbc52e7d4ba9dab66b60d4a3a158b5293e1ed9e9fee44423290e8a55"
     end
     on_intel do
-      url "https://github.com/zoxy-io/zoxy/releases/download/v2.0.0/zoxy-2.0.0-x86_64-linux.tar.gz"
-      sha256 "ffe37c382172f3b4cbaaf80e85593991e408a25b5015563f9ff0b0be12dbbaf8"
+      url "https://github.com/zoxy-io/zoxy/releases/download/v2.1.0/zoxy-2.1.0-x86_64-linux.tar.gz"
+      sha256 "4746446a18038d95b0a9f9dc760f0ff85253ad171940bdc6eb7e5bd48f55528e"
     end
   end
 
