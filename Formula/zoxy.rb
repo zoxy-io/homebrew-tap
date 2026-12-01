@@ -8,30 +8,29 @@ class Zoxy < Formula
     strategy :github_latest
   end
 
-  # Apple Silicon only. There is no Intel macOS bottle from
-  # 0.2.0 on: building one needs an Intel macOS runner, and
-  # GitHub's is retired. Homebrew on an Intel Mac will report
-  # that no bottle is available rather than download one that
-  # cannot run, which is the failure worth having.
+  # Both Mac architectures. The Intel binary is cross-compiled on
+  # Apple Silicon and smoke-tested there under Rosetta 2, so it
+  # keeps the default x86_64 baseline rather than the Linux
+  # build's x86_64_v3.
   on_macos do
     on_arm do
-      url "https://github.com/zoxy-io/zoxy/releases/download/v2.1.0/zoxy-2.1.0-aarch64-macos.tar.gz"
-      sha256 "267a33e14c96691bd959cdf5561069915c9ea8f194bd1178065e09f147816090"
+      url "https://github.com/zoxy-io/zoxy/releases/download/v2.1.1/zoxy-2.1.1-aarch64-macos.tar.gz"
+      sha256 "959e1c85c053c51b6aaee6b88dc6bfd72f3b7eaed24e387acd87869dc05181f1"
     end
     on_intel do
-      url "https://github.com/zoxy-io/zoxy/releases/download/v2.1.0/zoxy-2.1.0-x86_64-macos.tar.gz"
-      sha256 "c323f953bb359af407017c9a18f37c5c356edcc036e0750872fa176cd6b23ec5"
+      url "https://github.com/zoxy-io/zoxy/releases/download/v2.1.1/zoxy-2.1.1-x86_64-macos.tar.gz"
+      sha256 "0f5ed1e941f78e30abe533e8a8c8a7e3addd118bde9fd3da5bd6dbd2c3a4227f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zoxy-io/zoxy/releases/download/v2.1.0/zoxy-2.1.0-aarch64-linux.tar.gz"
-      sha256 "a415b0e8fbc52e7d4ba9dab66b60d4a3a158b5293e1ed9e9fee44423290e8a55"
+      url "https://github.com/zoxy-io/zoxy/releases/download/v2.1.1/zoxy-2.1.1-aarch64-linux.tar.gz"
+      sha256 "d03a09cb19e01a9c0a6f1d4c3de39962e9fff7e4eec57dbbdc2a81f3994d5ee6"
     end
     on_intel do
-      url "https://github.com/zoxy-io/zoxy/releases/download/v2.1.0/zoxy-2.1.0-x86_64-linux.tar.gz"
-      sha256 "4746446a18038d95b0a9f9dc760f0ff85253ad171940bdc6eb7e5bd48f55528e"
+      url "https://github.com/zoxy-io/zoxy/releases/download/v2.1.1/zoxy-2.1.1-x86_64-linux.tar.gz"
+      sha256 "b1f7d47eadbb33f4e894a42aadd1ae5f2e0fdcb910fbad17b82c9dff345e8551"
     end
   end
 
