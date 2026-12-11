@@ -10,23 +10,23 @@ class Zrk < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/zoxy-io/zrk/releases/download/v3.0.5/zrk-3.0.5-aarch64-macos.tar.gz"
-      sha256 "a02f8df84e8b2ea0418c20ae7a2a6113814759b383998134af8ae30009d4fd92"
+      url "https://github.com/zoxy-io/zrk/releases/download/v3.1.0/zrk-3.1.0-aarch64-macos.tar.gz"
+      sha256 "4f362040b961e3373239b724f893c535ea3afc6e715b4f631e9b857ac58aa221"
     end
     on_intel do
-      url "https://github.com/zoxy-io/zrk/releases/download/v3.0.5/zrk-3.0.5-x86_64-macos.tar.gz"
-      sha256 "10f3dfa8f9435b8ae02ccc7279937242a31642df63827bf7d6ac1778ae77e342"
+      url "https://github.com/zoxy-io/zrk/releases/download/v3.1.0/zrk-3.1.0-x86_64-macos.tar.gz"
+      sha256 "d8500ba61640c22dd0625da00f0311e24f44a04d4c5a8af34a690d3af29c36b5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zoxy-io/zrk/releases/download/v3.0.5/zrk-3.0.5-aarch64-linux.tar.gz"
-      sha256 "6e2bea16e467193e9dcf6420e1692d3fb4e999f77fe7e374298516b8b330547b"
+      url "https://github.com/zoxy-io/zrk/releases/download/v3.1.0/zrk-3.1.0-aarch64-linux.tar.gz"
+      sha256 "9bb1ca6f124ae818e8e8eaee0ac4b682292b23fa1674c3687a07f8a5b220b627"
     end
     on_intel do
-      url "https://github.com/zoxy-io/zrk/releases/download/v3.0.5/zrk-3.0.5-x86_64-linux.tar.gz"
-      sha256 "7416bf9260b262ffe748f58201fdb919dee295489945c954898a8ab26ec866d6"
+      url "https://github.com/zoxy-io/zrk/releases/download/v3.1.0/zrk-3.1.0-x86_64-linux.tar.gz"
+      sha256 "e9c413ab227a0c32a50041ad45d764ef79c27a8d9664f3c5b80e9b4d7f07bd77"
     end
   end
 
