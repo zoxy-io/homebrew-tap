@@ -14,23 +14,23 @@ class Zoxy < Formula
   # build's x86_64_v3.
   on_macos do
     on_arm do
-      url "https://github.com/zoxy-io/zoxy/releases/download/v2.2.0/zoxy-2.2.0-aarch64-macos.tar.gz"
-      sha256 "f30f128c6f78e9cf64af2857cbea53fbc90842f24dc6976b1fde4f43b3e7b1bd"
+      url "https://github.com/zoxy-io/zoxy/releases/download/v2.3.0/zoxy-2.3.0-aarch64-macos.tar.gz"
+      sha256 "3fc85e7d6f5bbd1e69eeb7a6a4a581f8f85e9875cd26abc4eb258e5311ec6b22"
     end
     on_intel do
-      url "https://github.com/zoxy-io/zoxy/releases/download/v2.2.0/zoxy-2.2.0-x86_64-macos.tar.gz"
-      sha256 "96956f8093b7bc117c6de29d2eb7dfecb98ecb74e0a32adf01d37463f28c1840"
+      url "https://github.com/zoxy-io/zoxy/releases/download/v2.3.0/zoxy-2.3.0-x86_64-macos.tar.gz"
+      sha256 "ebfe6058ebc184d7a3bc51f132063dedb6abe586f782f26d85ae323a0abc94e6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/zoxy-io/zoxy/releases/download/v2.2.0/zoxy-2.2.0-aarch64-linux.tar.gz"
-      sha256 "bb6884614601ba4bfea4af1dcbc48894d686b3ab480d3613c3748caeaabc28c0"
+      url "https://github.com/zoxy-io/zoxy/releases/download/v2.3.0/zoxy-2.3.0-aarch64-linux.tar.gz"
+      sha256 "fc86092608f7d670c8f89bc20e901b7034103c7569fef959e2601a96408d4b05"
     end
     on_intel do
-      url "https://github.com/zoxy-io/zoxy/releases/download/v2.2.0/zoxy-2.2.0-x86_64-linux.tar.gz"
-      sha256 "d667a21172afdba5c986a3cfcaaca7d690de7ec44aa87d15bd516393838c9382"
+      url "https://github.com/zoxy-io/zoxy/releases/download/v2.3.0/zoxy-2.3.0-x86_64-linux.tar.gz"
+      sha256 "d2eb72a2c0105fa39794a3911bf65e054f789af4bc2e0911aaa45678b43b304e"
     end
   end
 
